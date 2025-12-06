@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrightMinds - Online Tuition for Kids</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+
+<body>
+    <!-- Floating Background Elements -->
+    <!-- Floating Background Elements -->
+    <canvas id="background-canvas"></canvas>
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+    <div class="floating-shape shape-4"></div>
+    <div class="floating-shape shape-5"></div>
+
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">BrightMinds<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#classes">Classes</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#contact" class="btn-primary">Enroll Now</a></li>
+            </ul>
+            <button class="mobile-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text fade-in-up">
+                    <h1>Master <span>English</span> with Fun!</h1>
+                    <p>Expert online English tuition for LKG to 10th Standard. Phonics, Grammar, Creative Writing, and
+                        Spoken English.</p>
+                    <div class="cta-group">
+                        <a href="#contact" class="btn-primary pulse-anim">Get Started Free</a>
+                        <a href="#classes" class="btn-secondary">Explore Classes</a>
+                    </div>
+                </div>
+                <div class="hero-image fade-in-up delay-200">
+                    <img src="assets/hero.png" alt="Happy kids learning online">
+                </div>
+            </div>
+        </section>
+
+        <section id="classes" class="classes">
+            <div class="container">
+                <h2 class="section-title fade-in-on-scroll">Levels Based on Proficiency</h2>
+                <div class="classes-grid">
+                    <div class="class-card fade-in-on-scroll delay-100">
+                        <div class="card-icon lkg-ukg">🌱</div>
+                        <h3>Beginner</h3>
+                        <p><strong>Foundation Building</strong><br>Phonics, Alphabet mastery, and basic vocabulary.
+                            Perfect for starters.</p>
+                        <a href="#contact" class="card-link">Book Assessment &rarr;</a>
+                    </div>
+                    <div class="class-card fade-in-on-scroll delay-200">
+                        <div class="card-icon primary">🚀</div>
+                        <h3>Intermediate</h3>
+                        <p><strong>Fluency & Grammar</strong><br>Sentence construction, reading comprehension, and
+                            grammar rules.</p>
+                        <a href="#contact" class="card-link">Book Assessment &rarr;</a>
+                    </div>
+                    <div class="class-card fade-in-on-scroll delay-300">
+                        <div class="card-icon secondary">🎤</div>
+                        <h3>Professional</h3>
+                        <p><strong>Advanced Mastery</strong><br>Creative writing, public speaking, debates, and
+                            literature analysis.</p>
+                        <a href="#contact" class="card-link">Book Assessment &rarr;</a>
+                    </div>
+                </div>
+                <p style="text-align: center; margin-top: 30px; color: #666; font-style: italic;">* We place students
+                    based on a free assessment, not just their age/grade.</p>
+            </div>
+        </section>
+
+        <!-- Interactive Quiz Section -->
+        <section id="quiz" class="quiz-section">
+            <div class="container">
+                <h2 class="section-title fade-in-on-scroll">Not Sure Which Level? 🤔</h2>
+                <p class="section-subtitle">Play our quick game to find your perfect match!</p>
+
+                <div class="quiz-container fade-in-on-scroll">
+                    <!-- Start Screen -->
+                    <div id="quiz-start" class="quiz-step active">
+                        <div class="quiz-icon">🎮</div>
+                        <h3>English Wizard Challenge</h3>
+                        <p>Answer 3 simple questions to unlock your level.</p>
+                        <button class="btn-primary" onclick="startQuiz()">Start Game</button>
+                    </div>
+
+                    <!-- Question Steps (Injected via JS) -->
+                    <div id="quiz-question" class="quiz-step">
+                        <!-- Questions go here -->
+                    </div>
+
+                    <!-- Result Screen -->
+                    <div id="quiz-result" class="quiz-step">
+                        <!-- Results go here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="why-us" class="features">
+            <div class="container">
+                <h2 class="section-title fade-in-on-scroll">Why Parents Trust Us</h2>
+                <div class="features-grid">
+                    <div class="feature-item fade-in-on-scroll">
+                        <img src="assets/feature-live.png" alt="Live Classes">
+                        <h3>Interactive Live Classes</h3>
+                        <p>Real-time interaction with expert teachers who care.</p>
+                    </div>
+                    <div class="feature-item fade-in-on-scroll delay-200">
+                        <img src="assets/feature-fun.png" alt="Fun Learning">
+                        <h3>Gamified Learning</h3>
+                        <p>Quizzes, rewards, and animations to keep kids engaged.</p>
+                    </div>
+                    <div class="feature-item fade-in-on-scroll delay-400">
+                        <div class="placeholder-icon">❤️</div>
+                        <h3>Personal Attention</h3>
+                        <p>Small batch sizes ensuring every child gets noticed.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Roadmap Section -->
+        <section id="roadmap" class="roadmap">
+            <div class="container">
+                <h2 class="section-title fade-in-on-scroll">Your Child's Journey</h2>
+                <div class="timeline">
+                    <div class="timeline-item fade-in-on-scroll">
+                        <div class="timeline-icon">🌱</div>
+                        <div class="timeline-content">
+                            <h3>Step 1: Assessment</h3>
+                            <p>We analyze current skills to find the perfect starting point.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-in-on-scroll delay-100">
+                        <div class="timeline-icon">🧱</div>
+                        <div class="timeline-content">
+                            <h3>Step 2: Foundation</h3>
+                            <p>Building core vocabulary and phonics skills.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-in-on-scroll delay-200">
+                        <div class="timeline-icon">🗣️</div>
+                        <div class="timeline-content">
+                            <h3>Step 3: Fluency</h3>
+                            <p>Constructing sentences and expressing thoughts clearly.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-in-on-scroll delay-300">
+                        <div class="timeline-icon">🏆</div>
+                        <div class="timeline-content">
+                            <h3>Step 4: Mastery</h3>
+                            <p>Public speaking, debates, and creative writing excellence.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials">
+            <div class="container">
+                <h2 class="section-title fade-in-on-scroll">Happy Parents & Kids</h2>
+                <div class="testimonial-carousel fade-in-on-scroll">
+                    <button class="prev-btn" aria-label="Previous Testimonial">❮</button>
+                    <div class="testimonial-track-container">
+                        <ul class="testimonial-track">
+                            <li class="testimonial-slide current-slide">
+                                <div class="review-card">
+                                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                                    <p class="review-text">"My son loves the interactive games! He speaks English so
+                                        confidently now."</p>
+                                    <div class="reviewer-info">
+                                        <div class="avatar">🦊</div>
+                                        <div class="details">
+                                            <span class="name">Sarah</span>
+                                            <span class="role">Mom of Leo (Age 6)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="testimonial-slide">
+                                <div class="review-card">
+                                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                                    <p class="review-text">"The 1-on-1 attention is amazing. We saw improvement in just
+                                        2 weeks."</p>
+                                    <div class="reviewer-info">
+                                        <div class="avatar">🐻</div>
+                                        <div class="details">
+                                            <span class="name">Rajesh</span>
+                                            <span class="role">Dad of Priya (Age 10)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="testimonial-slide">
+                                <div class="review-card">
+                                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                                    <p class="review-text">"Mrs. Owl is so funny! I love my English class."</p>
+                                    <div class="reviewer-info">
+                                        <div class="avatar">🐰</div>
+                                        <div class="details">
+                                            <span class="name">Aaryan</span>
+                                            <span class="role">Student (Age 8)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="next-btn" aria-label="Next Testimonial">❯</button>
+                </div>
+                <div class="carousel-nav">
+                    <button class="carousel-indicator current-slide"></button>
+                    <button class="carousel-indicator"></button>
+                    <button class="carousel-indicator"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq">
+            <div class="container">
+                <h2 class="section-title fade-in-on-scroll">Common Questions</h2>
+                <div class="faq-container fade-in-on-scroll">
+                    <div class="faq-item">
+                        <button class="faq-question">Do I need a laptop? <span class="plus">+</span></button>
+                        <div class="faq-answer">
+                            <p>A laptop or tablet is recommended for the best interactive experience, but a smartphone
+                                works too!</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Can I change my class time? <span class="plus">+</span></button>
+                        <div class="faq-answer">
+                            <p>Yes! We offer flexible scheduling. Just let us know 24 hours in advance.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Is the trial class really free? <span
+                                class="plus">+</span></button>
+                        <div class="faq-answer">
+                            <p>Absolutely! It's a 100% free, no-obligation session to assess your child's level.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container contact-wrapper fade-in-on-scroll">
+                <div class="contact-text">
+                    <h2>Start Your Journey!</h2>
+                    <p>Book a <strong>Free Demo & Assessment</strong>. We'll find the perfect level for your child.</p>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Parent's Name" required>
+                    <input type="tel" placeholder="Phone Number" required>
+
+                    <label style="font-size: 0.9rem; color: #666; margin-bottom: -10px; margin-left: 5px;">Preferred
+                        Learning Mode:</label>
+                    <select required>
+                        <option value="group">Group Class (Social Learning)</option>
+                        <option value="1on1">1-on-1 (Personal Focus)</option>
+                    </select>
+
+                    <label style="font-size: 0.9rem; color: #666; margin-bottom: -10px; margin-left: 5px;">Current
+                        Estimated Level:</label>
+                    <select required>
+                        <option value="unsure" selected>Not Sure (Assess Me)</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="professional">Professional</option>
+                    </select>
+
+                    <button type="submit" class="btn-primary">Book Free Assessment</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+
+
+    <footer id="contact">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo">BrightMinds<span class="dot">.</span></a>
+                <p class="tagline">Empowering young minds with confidence and creativity through English mastery.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                    <a href="#" aria-label="YouTube">▶️</a>
+                </div>
+            </div>
+
+            <div class="footer-col links-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#classes">Classes</a></li>
+                    <li><a href="#roadmap">Learning Roadmap</a></li>
+                    <li><a href="#testimonials">Happy Parents</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>📧 hello@brightminds.com</li>
+                    <li>📞 +1 (555) 123-4567</li>
+                    <li>📍 123 Learning Lane, Edutown</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 BrightMinds Online Tuition. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top">↑</button>
+
+    <!-- Chatbot Widget -->
+    <div class="chat-widget">
+        <button class="chat-toggle" aria-label="Open Chat">
+            <span class="chat-icon">💬</span>
+        </button>
+        <div class="chat-window">
+            <div class="chat-header">
+                <h3>Mrs. Owl 🦉</h3>
+                <button class="chat-close" aria-label="Close Chat">×</button>
+            </div>
+            <div class="chat-body">
+                <div class="message bot-message">
+                    Hi! I'm Mrs. Owl. Ask me about: <br>
+                    <span class="suggestion" onclick="sendSuggestion('Fees')">Fees</span>
+                    <span class="suggestion" onclick="sendSuggestion('Demo Class')">Demo Class</span>
+                    <span class="suggestion" onclick="sendSuggestion('Syllabus')">Syllabus</span>
+                </div>
+            </div>
+            <div class="chat-footer">
+                <input type="text" id="chat-input" placeholder="Ask a question...">
+                <button id="send-btn">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container"></div>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function () {
+            // REPLACE WITH YOUR PUBLIC KEY
+            emailjs.init("EaPsP00YgFL6DZAIw");
+        })();
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
